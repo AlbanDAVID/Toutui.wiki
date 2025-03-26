@@ -1,1 +1,1 @@
-- Installation issue 
+- [Installation issues](https://github.com/AlbanDAVID/Toutui/wiki/Installation-issues)
