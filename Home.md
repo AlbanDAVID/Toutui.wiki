@@ -1,1 +1,2 @@
 - [Installation issues](https://github.com/AlbanDAVID/Toutui/wiki/Installation-issues)
+- [Troubleshooting Error Messages](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-Error-Messages)
