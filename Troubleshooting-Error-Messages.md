@@ -2,5 +2,14 @@
 
 ### builder error: relative URL without a base                                             
 > add http:// or https:// before your server address.   
-Valid Server Address Formats : e.g http://localhost:13378 , http://192.168.2.1:13378, https://myserver.com
+Valid server address formats : e.g. http://localhost:13378 , http://192.168.2.1:13378, https://myserver.com
+
+### error sending request for url (https://audiobook.nuagemagique.duckdns.org//login): error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+> Generally, it appears if the server can't be reached (so it's more of an issue on the server side). Retry later.
+
+### Login failed
+> wrong username and/or password 
+
+
+
 
