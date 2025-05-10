@@ -4,6 +4,8 @@ Select option: (1/2/Q (to quit the installation)) `
 
 If you chose option 1, and there is a problem to installing packages (package marked as missing but it's not the case). It's mainly due to this [issue](https://github.com/Homebrew/brew/issues/13614). Best thing is to install packages by yourself (VLC, Netcat, gsed) and try again an installation and choose option 2.
 
+## Failed to download the binary. Please try again later.
+Due to a issue during the binary downloading. Normally, it would work if you try again later.
 
 ## Missing dependencies 
 During installation, the script may fail due to a missing dependency (this may especially happen during rust compilation time).
