@@ -1,4 +1,4 @@
-## Missing dependencies with automatic installation (hello_toutui)
+## Missing dependencies 
 During installation, the script may fail due to a missing dependency (this may especially happen during rust compilation time).
 1) Enter your password if it's asked.
 1) Read the error message to check which dependency is missing.
