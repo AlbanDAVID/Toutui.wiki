@@ -1,3 +1,10 @@
+## macOS packages missing but already installed
+`[IMPORTANT] Please note: package detection via Homebrew can sometimes be unreliable (but it's not risky). If you encounter issues, install the packages by yourself and select 2.
+Select option: (1/2/Q (to quit the installation)) `
+
+If you chose option 1, and there is a problem to installing packages (package marked as missing but it's not the case). It's mainly due to this [issue](https://github.com/Homebrew/brew/issues/13614). Best thing is to install packages by yourself (VLC, Netcat, gsed) and try again an installation and choose option 2.
+
+
 ## Missing dependencies 
 During installation, the script may fail due to a missing dependency (this may especially happen during rust compilation time).
 1) Enter your password if it's asked.
