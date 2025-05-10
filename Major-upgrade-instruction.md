@@ -8,6 +8,8 @@ If you installed Toutui from fource with `./hello_toutui.sh install` it's recomm
 cd /usr/bin
 sudo rm toutui
 ```
+>[!WARNING]
+> Save `config.toml` file, if needed.
 ```
 cd ~/.config
 sudo rm -r toutui
@@ -24,6 +26,8 @@ You can now install Toutui by following instructions in the readme.
 cd /usr/local/bin
 sudo rm toutui
 ```
+>[!WARNING]
+> Save `config.toml` file, if needed.
 ```
 cd ~/Library/Preferences
 sudo rm -r toutui
