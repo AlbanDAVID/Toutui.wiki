@@ -1,3 +1,3 @@
 - [Installation issues](https://github.com/AlbanDAVID/Toutui/wiki/Installation-issues)
-- [Troubleshooting Error Messages](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-Error-Messages)
+- [Troubleshooting](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-Error-Messages)
 - [Major upgrade instruction](https://github.com/AlbanDAVID/Toutui/wiki/Major-upgrade-instruction)
