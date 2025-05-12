@@ -9,7 +9,9 @@ Due to a issue during the binary downloading. Normally, it would work if you try
 
 ## Archlinux yay
 **Error: configuration file "~/.config/toutui/config.toml" not found**
+
 OR
+
 **thread 'main' panicked at src/utils/logs.rs:32:10:**
 
 Do this:
