@@ -21,7 +21,7 @@ Do this:
 
 Token encryption in the database (NOTE: replace 'secret'):
 ```
-'TOUTUI_SECRET_KEY=secret' >> ~/.config/toutui/.env
+echo 'TOUTUI_SECRET_KEY=secret' >> ~/.config/toutui/.env
 ```
 
 ## Missing dependencies 
