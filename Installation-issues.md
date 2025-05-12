@@ -7,6 +7,23 @@ If you chose option 1, and there is a problem to installing packages (package ma
 ## Failed to download the binary. Please try again later.
 Due to a issue during the binary downloading. Normally, it would work if you try again later.
 
+## Archlinux yay
+**Error: configuration file "~/.config/toutui/config.toml" not found**
+
+Do this:
+```
+mkdir -p ~/.config/toutui
+cp /usr/share/toutui/config.example.toml ~/.config/toutui/config.toml
+```
+**Error: No secret found in .env**
+
+Do this:
+
+Token encryption in the database (NOTE: replace 'secret'):
+```
+'TOUTUI_SECRET_KEY=secret' >> ~/.config/toutui/.env
+```
+
 ## Missing dependencies 
 During installation, the script may fail due to a missing dependency (this may especially happen during rust compilation time).
 1) Enter your password if it's asked.
