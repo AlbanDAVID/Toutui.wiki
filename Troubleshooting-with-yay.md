@@ -1,0 +1,1 @@
+The issues concerning yay are tracked [here.](https://aur.archlinux.org/packages/toutui-bin)
