@@ -1,4 +1,4 @@
 - [Installation/first run issues](https://github.com/AlbanDAVID/Toutui/wiki/Installation-first-run-issues)
 - [Troubleshooting](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-Error-Messages)
-- [Troubleshooting with yay](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-Error-Messages)
+- [Troubleshooting with AUR/yay](https://github.com/AlbanDAVID/Toutui/wiki/Troubleshooting-AUR-yay)
 - [Major upgrade instruction](https://github.com/AlbanDAVID/Toutui/wiki/Major-upgrade-instruction)
