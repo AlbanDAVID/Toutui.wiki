@@ -1,3 +1,22 @@
+## shasum: hello_toutui.sh: No such file or directory
+If you try to do `toutui --update` or `toutui --uninstall`
+
+You will have this error message : `shasum: hello_toutui.sh: No such file or directory`
+
+
+Solution : 
+
+For an update: 
+```
+bash -c 'expected_sha256="b5c41bcd3c480fd2ca6ec0031ccecf2cf7cf4ae01f591cad64a320fa7d72331d" export expected_sha256 tmpfile=$(mktemp) && curl -LsSf https://github.com/AlbanDAVID/Toutui/raw/stable/hello_toutui.sh -o "$tmpfile" && bash "$tmpfile" update && rm -f "$tmpfile"'
+```
+
+For uninstall: 
+```
+bash -c 'expected_sha256="b5c41bcd3c480fd2ca6ec0031ccecf2cf7cf4ae01f591cad64a320fa7d72331d" export expected_sha256 tmpfile=$(mktemp) && curl -LsSf https://github.com/AlbanDAVID/Toutui/raw/stable/hello_toutui.sh -o "$tmpfile" && bash "$tmpfile" uninstall && rm -f "$tmpfile"'
+```
+
+
 ## Login
 
 ### builder error: relative URL without a base                                             
