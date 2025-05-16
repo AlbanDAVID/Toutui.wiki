@@ -1,1 +1,1 @@
-The issues concerning yay/AUR are tracked [here.](https://aur.archlinux.org/packages/toutui-bin)
+The issues concerning yay/AUR are tracked [here](https://aur.archlinux.org/packages/toutui-bin) (toutui-bin) or [here](https://aur.archlinux.org/packages/toutui-git) (toutui-git).
