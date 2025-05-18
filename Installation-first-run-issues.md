@@ -14,14 +14,14 @@ OR
 
 **thread 'main' panicked at src/utils/logs.rs:32:10:**
 
-Do this:
+Solution:
 ```
 mkdir -p ~/.config/toutui
 cp /usr/share/toutui/config.example.toml ~/.config/toutui/config.toml
 ```
 **Error: No secret found in .env**
 
-Do this:
+Solution:
 
 Token encryption in the database (NOTE: replace 'secret'):
 ```
