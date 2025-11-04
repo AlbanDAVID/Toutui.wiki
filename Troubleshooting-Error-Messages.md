@@ -39,6 +39,10 @@ You can change the path in `Exec` variable from `~/.local/share/application/tout
 
 If it does not work, maybe you have to configure something in your app launcher.
 
+You can also try this : 
+
+`ln -s $(which <your_favorite_terminal>) /usr/bin/xdg-terminal-exec`
+(may require sudo)
 
 
 
